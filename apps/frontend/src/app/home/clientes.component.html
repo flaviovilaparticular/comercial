@@ -1,0 +1,117 @@
+<!-- Hero interno -->
+<section class="bg-dark text-white py-5">
+    <div class="container py-3">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <span class="badge bg-primary text-uppercase mb-2 px-3 py-2">Nuestros Clientes</span>
+                <h1 class="display-5 fw-bold mb-3">{{ encabezado.titulo }}</h1>
+                <p class="lead text-light opacity-75 mb-0">
+                    {{ encabezado.subtitulo }}
+                </p>
+            </div>
+            <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                <a routerLink="/contact" class="btn btn-primary btn-lg px-4">
+                    <i class="bi bi-person-plus me-2"></i>Sumate como cliente
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sectores / Rubros que atendemos -->
+<section class="py-5 bg-light border-bottom">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-6 col-lg-3" *ngFor="let rubro of rubros">
+                <div class="p-3 bg-white rounded-4 shadow-sm h-100">
+                    <i class="bi {{ rubro.icono }} text-primary fs-1 mb-2 d-block"></i>
+                    <h6 class="fw-bold mb-1">{{ rubro.nombre }}</h6>
+                    <small class="text-muted">{{ rubro.cantidad }}</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Grilla de Clientes Destacados -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Empresas y comercios que confían en nosotros</h2>
+            <p class="text-muted">Algunos de los clientes que operan diariamente con nuestro equipo y sistema de
+                gestión.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4" *ngFor="let cliente of clientesDestacados">
+                <div class="card h-100 border-0 shadow-sm p-3 card-hover">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="bg-primary-subtle text-primary rounded-3 d-flex align-items-center justify-content-center me-3"
+                                 style="width: 52px; height: 52px; min-width: 52px;">
+                                <i class="bi {{ cliente.icono }} fs-3"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-0">{{ cliente.nombre }}</h5>
+                                <small class="text-primary fw-semibold">{{ cliente.rubro }}</small>
+                            </div>
+                        </div>
+
+                        <p class="text-muted small mb-4 flex-grow-1">
+                            {{ cliente.detalle }}
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center pt-3 border-top small text-muted">
+                            <span><i class="bi bi-geo-alt me-1 text-primary"></i>{{ cliente.localidad }}</span>
+                            <span class="badge bg-light text-dark border">{{ cliente.desde }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonios / Experiencias -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">La experiencia de trabajar juntos</h2>
+            <p class="text-muted">Comentarios de quienes utilizan nuestros servicios y cuentas corrientes.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4" *ngFor="let item of testimonios">
+                <div class="card h-100 border-0 shadow-sm p-4">
+                    <div class="text-warning mb-3">
+                        <i class="bi bi-star-fill me-1"></i>
+                        <i class="bi bi-star-fill me-1"></i>
+                        <i class="bi bi-star-fill me-1"></i>
+                        <i class="bi bi-star-fill me-1"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="text-muted fst-italic mb-4">
+                        "{{ item.texto }}"
+                    </p>
+                    <div class="mt-auto">
+                        <h6 class="fw-bold mb-0">{{ item.autor }}</h6>
+                        <small class="text-primary">{{ item.empresa }}</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Final -->
+<section class="py-5 bg-primary text-white text-center">
+    <div class="container">
+        <h3 class="fw-bold mb-3">¿Querés abrir tu cuenta corriente o pedir una cotización?</h3>
+        <p class="opacity-75 mb-4">
+            Atención directa para empresas, profesionales y consumidores finales.
+        </p>
+        <a routerLink="/contact" class="btn btn-light text-primary fw-semibold btn-lg px-4">
+            <i class="bi bi-chat-dots me-2"></i>Hablar con un asesor
+        </a>
+    </div>
+</section>

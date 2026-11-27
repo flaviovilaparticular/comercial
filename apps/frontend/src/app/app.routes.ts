@@ -1,5 +1,6 @@
 import { Route } from '@angular/router';
 import { AcercadeComponent } from './home/acercade.component';
+
 import { LayoutComponent } from './layout/layout.component';
 import { HomeComponent } from './home/home.component';
 import { LoginComponent } from './users/login/login.component';
@@ -34,6 +35,10 @@ export const appRoutes: Route[] = [
                 path: 'acercade',
                 loadComponent: () =>
                     import('./home/acercade.component').then(m => m.AcercadeComponent)
+            },
+            {
+                path: 'clientes',
+                loadComponent: () => import('./home/clientes.component').then(m => m.ClientesComponent)
             },
             { path: 'login', component: LoginComponent },
             { path: 'menu', component: MenuComponent },
