@@ -209,7 +209,7 @@
         },
         {
           "file": "apps/frontend/src/app/app.routes.ts",
-          "hash": "5020092003472846048",
+          "hash": "6591368524654829347",
           "deps": [
             "npm:@angular/router"
           ]
@@ -306,6 +306,23 @@
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/acercade.component.css",
+          "hash": "5926989627895406192"
+        },
+        {
+          "file": "apps/frontend/src/app/home/acercade.component.html",
+          "hash": "16750112870546749460"
+        },
+        {
+          "file": "apps/frontend/src/app/home/acercade.component.ts",
+          "hash": "12577322533190124562",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
           ]
         },
         {
@@ -423,10 +440,6 @@
           ]
         },
         {
-          "file": "apps/frontend/src/app/services/auth.serice.ts",
-          "hash": "3244421341483603138"
-        },
-        {
           "file": "apps/frontend/src/app/services/cuentacorriente.service.ts",
           "hash": "5281388590680906375",
           "deps": [
@@ -491,7 +504,7 @@
         },
         {
           "file": "apps/frontend/src/app/services/user.services.ts",
-          "hash": "13632916470353611033",
+          "hash": "5946169589801391990",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common",
@@ -587,6 +600,39 @@
         {
           "file": "apps/frontend/tsconfig.spec.json",
           "hash": "1029128818174064697"
+        }
+      ],
+      "frontend-e2e": [
+        {
+          "file": "apps/frontend-e2e/eslint.config.cjs",
+          "hash": "5108899909509588183",
+          "deps": [
+            "npm:eslint-plugin-playwright"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/playwright.config.ts",
+          "hash": "4535250053304126287",
+          "deps": [
+            "npm:@playwright/test",
+            "npm:@nx/playwright",
+            "npm:@nx/devkit"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/project.json",
+          "hash": "16623643415870234688"
+        },
+        {
+          "file": "apps/frontend-e2e/src/example.spec.ts",
+          "hash": "16019101014373124625",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/tsconfig.json",
+          "hash": "2249461092017240593"
         }
       ],
       "backend": [
@@ -929,39 +975,6 @@
         {
           "file": "apps/backend/tsconfig.spec.json",
           "hash": "17313551537729802733"
-        }
-      ],
-      "frontend-e2e": [
-        {
-          "file": "apps/frontend-e2e/eslint.config.cjs",
-          "hash": "5108899909509588183",
-          "deps": [
-            "npm:eslint-plugin-playwright"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/playwright.config.ts",
-          "hash": "4535250053304126287",
-          "deps": [
-            "npm:@playwright/test",
-            "npm:@nx/playwright",
-            "npm:@nx/devkit"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/project.json",
-          "hash": "16623643415870234688"
-        },
-        {
-          "file": "apps/frontend-e2e/src/example.spec.ts",
-          "hash": "16019101014373124625",
-          "deps": [
-            "npm:@playwright/test"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/tsconfig.json",
-          "hash": "2249461092017240593"
         }
       ]
     },
