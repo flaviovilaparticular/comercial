@@ -1,6 +1,81 @@
 {
   "version": "6.0",
-  "nxVersion": "21.5.2",
+  "nxVersion": "19.8.4",
+  "deps": {
+    "@angular/animations": "^20.2.4",
+    "@angular/common": "~20.2.0",
+    "@angular/compiler": "~20.2.0",
+    "@angular/core": "~20.2.0",
+    "@angular/forms": "~20.2.0",
+    "@angular/platform-browser": "~20.2.0",
+    "@angular/platform-browser-dynamic": "~20.2.0",
+    "@angular/router": "~20.2.0",
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "@types/jwt-decode": "^2.2.1",
+    "axios": "^1.6.0",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1",
+    "cors": "^2.8.5",
+    "express": "~4.18.1",
+    "jsonwebtoken": "^9.0.2",
+    "jwt-decode": "^4.0.0",
+    "mongoose": "^8.19.0",
+    "rxjs": "~7.8.0",
+    "sweetalert2": "^11.26.2",
+    "zone.js": "~0.15.0",
+    "@angular-devkit/build-angular": "~20.2.0",
+    "@angular-devkit/core": "~20.2.0",
+    "@angular-devkit/schematics": "~20.2.0",
+    "@angular/build": "~20.2.0",
+    "@angular/cli": "~20.2.0",
+    "@angular/compiler-cli": "~20.2.0",
+    "@angular/language-service": "~20.2.0",
+    "@eslint/js": "^9.8.0",
+    "@nrwl/angular": "^19.8.4",
+    "@nrwl/node": "^19.8.4",
+    "@nx/angular": "21.5.2",
+    "@nx/devkit": "21.5.2",
+    "@nx/esbuild": "19.8.4",
+    "@nx/eslint": "21.5.2",
+    "@nx/eslint-plugin": "21.5.2",
+    "@nx/jest": "21.5.2",
+    "@nx/js": "21.5.2",
+    "@nx/node": "19.8.4",
+    "@nx/playwright": "21.5.2",
+    "@nx/web": "21.5.2",
+    "@nx/workspace": "21.5.2",
+    "@playwright/test": "^1.36.0",
+    "@schematics/angular": "~20.2.0",
+    "@swc-node/register": "~1.9.1",
+    "@swc/core": "~1.5.7",
+    "@swc/helpers": "~0.5.11",
+    "@types/cors": "^2.8.19",
+    "@types/express": "~4.17.13",
+    "@types/jest": "^30.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "20.19.9",
+    "@typescript-eslint/utils": "^8.40.0",
+    "angular-eslint": "^20.2.0",
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.19.2",
+    "eslint": "^9.8.0",
+    "eslint-config-prettier": "^10.0.0",
+    "eslint-plugin-playwright": "^1.6.2",
+    "jest": "^30.0.2",
+    "jest-environment-jsdom": "^30.0.2",
+    "jest-environment-node": "^29.7.0",
+    "jest-preset-angular": "~15.0.0",
+    "jest-util": "^30.0.2",
+    "nx": "21.5.2",
+    "prettier": "^2.6.2",
+    "ts-jest": "^29.4.0",
+    "ts-node": "10.9.1",
+    "tslib": "^2.3.0",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.40.0"
+  },
   "pathMappings": {},
   "nxJsonPlugins": [
     {
@@ -17,7 +92,138 @@
     }
   ],
   "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "tmp/backend/main-with-require-overrides.js",
+        "hash": "5632968825117400376"
+      },
+      {
+        "file": "localidades_array.json",
+        "hash": "250243830524254863"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": "localidades_neuquen.ndjson",
+        "hash": "9125088022977453854"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "10770449096712831357"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "2940252927058252050"
+      },
+      {
+        "file": "package.json",
+        "hash": "16956255362439862066"
+      },
+      {
+        "file": "localidades.json",
+        "hash": "1125954287209021948"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "5407418692668764289"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": ".npmrc",
+        "hash": "1743485301228659824"
+      },
+      {
+        "file": "provincias.ndjson",
+        "hash": "2837368727506543024"
+      },
+      {
+        "file": "nx.json",
+        "hash": "14508511091007246065"
+      },
+      {
+        "file": "eslint.config.js",
+        "hash": "2478217381773231556"
+      },
+      {
+        "file": "descargar_localidades.sh",
+        "hash": "13998710950959389692"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "16936441711144470533"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "17554676857246940898"
+      },
+      {
+        "file": "localidades.ndjson",
+        "hash": "4497696427750424707"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "55419664441019965"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "3514828169431742997"
+      },
+      {
+        "file": "localidades.sh",
+        "hash": "4286652278149563526"
+      },
+      {
+        "file": "README.md",
+        "hash": "736736864670633800"
+      },
+      {
+        "file": ".env",
+        "hash": "10677983660510315994"
+      }
+    ],
     "projectFileMap": {
+      "frontend-e2e": [
+        {
+          "file": "apps/frontend-e2e/eslint.config.cjs",
+          "hash": "5108899909509588183",
+          "deps": [
+            "npm:eslint-plugin-playwright"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/playwright.config.ts",
+          "hash": "4535250053304126287",
+          "deps": [
+            "npm:@playwright/test",
+            "npm:@nx/playwright",
+            "npm:@nx/devkit"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/project.json",
+          "hash": "16623643415870234688"
+        },
+        {
+          "file": "apps/frontend-e2e/src/example.spec.ts",
+          "hash": "16019101014373124625",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/tsconfig.json",
+          "hash": "2249461092017240593"
+        }
+      ],
       "backend": [
         {
           "file": "apps/backend/.env",
@@ -360,39 +566,6 @@
           "hash": "17313551537729802733"
         }
       ],
-      "frontend-e2e": [
-        {
-          "file": "apps/frontend-e2e/eslint.config.cjs",
-          "hash": "5108899909509588183",
-          "deps": [
-            "npm:eslint-plugin-playwright"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/playwright.config.ts",
-          "hash": "4535250053304126287",
-          "deps": [
-            "npm:@playwright/test",
-            "npm:@nx/playwright",
-            "npm:@nx/devkit"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/project.json",
-          "hash": "16623643415870234688"
-        },
-        {
-          "file": "apps/frontend-e2e/src/example.spec.ts",
-          "hash": "16019101014373124625",
-          "deps": [
-            "npm:@playwright/test"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/tsconfig.json",
-          "hash": "2249461092017240593"
-        }
-      ],
       "frontend": [
         {
           "file": "apps/frontend/eslint.config.cjs",
@@ -584,7 +757,7 @@
         },
         {
           "file": "apps/frontend/src/app/app.routes.ts",
-          "hash": "6591368524654829347",
+          "hash": "2197700351958604674",
           "deps": [
             "npm:@angular/router"
           ]
@@ -701,6 +874,41 @@
           ]
         },
         {
+          "file": "apps/frontend/src/app/home/clientes.component.css",
+          "hash": "5926989627895406192"
+        },
+        {
+          "file": "apps/frontend/src/app/home/clientes.component.html",
+          "hash": "11260991558051950066"
+        },
+        {
+          "file": "apps/frontend/src/app/home/clientes.component.ts",
+          "hash": "12869743932575385465",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/contacto.component.css",
+          "hash": "9814000395160440784"
+        },
+        {
+          "file": "apps/frontend/src/app/home/contacto.component.html",
+          "hash": "8057102810359385239"
+        },
+        {
+          "file": "apps/frontend/src/app/home/contacto.component.ts",
+          "hash": "14127305932397957699",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router",
+            "npm:@angular/forms"
+          ]
+        },
+        {
           "file": "apps/frontend/src/app/home/home.component.css",
           "hash": "4956047619746518043"
         },
@@ -711,6 +919,23 @@
         {
           "file": "apps/frontend/src/app/home/home.component.ts",
           "hash": "8118467294348759101",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/servicios.component.css",
+          "hash": "5926989627895406192"
+        },
+        {
+          "file": "apps/frontend/src/app/home/servicios.component.html",
+          "hash": "3149538018870344136"
+        },
+        {
+          "file": "apps/frontend/src/app/home/servicios.component.ts",
+          "hash": "8630698578134702389",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common",
@@ -977,105 +1202,6 @@
           "hash": "1029128818174064697"
         }
       ]
-    },
-    "nonProjectFiles": [
-      {
-        "file": ".env",
-        "hash": "10677983660510315994"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "55419664441019965"
-      },
-      {
-        "file": ".npmrc",
-        "hash": "1743485301228659824"
-      },
-      {
-        "file": ".prettierignore",
-        "hash": "5407418692668764289"
-      },
-      {
-        "file": ".prettierrc",
-        "hash": "16267754514737964994"
-      },
-      {
-        "file": ".vscode/extensions.json",
-        "hash": "17554676857246940898"
-      },
-      {
-        "file": ".vscode/settings.json",
-        "hash": "3514828169431742997"
-      },
-      {
-        "file": "README.md",
-        "hash": "736736864670633800"
-      },
-      {
-        "file": "descargar_localidades.sh",
-        "hash": "13998710950959389692"
-      },
-      {
-        "file": "eslint.config.js",
-        "hash": "2478217381773231556"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "10770449096712831357"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "6870352021923392442"
-      },
-      {
-        "file": "jest.preset.js",
-        "hash": "9430166341120122740"
-      },
-      {
-        "file": "localidades.json",
-        "hash": "1125954287209021948"
-      },
-      {
-        "file": "localidades.ndjson",
-        "hash": "4497696427750424707"
-      },
-      {
-        "file": "localidades.sh",
-        "hash": "4286652278149563526"
-      },
-      {
-        "file": "localidades_array.json",
-        "hash": "250243830524254863"
-      },
-      {
-        "file": "localidades_neuquen.ndjson",
-        "hash": "9125088022977453854"
-      },
-      {
-        "file": "nx.json",
-        "hash": "14508511091007246065"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "2940252927058252050"
-      },
-      {
-        "file": "package.json",
-        "hash": "16956255362439862066"
-      },
-      {
-        "file": "provincias.ndjson",
-        "hash": "2837368727506543024"
-      },
-      {
-        "file": "tmp/backend/main-with-require-overrides.js",
-        "hash": "5632968825117400376"
-      },
-      {
-        "file": "tsconfig.base.json",
-        "hash": "16936441711144470533"
-      }
-    ]
-  },
-  "externalNodesHash": "1364589802687676542"
+    }
+  }
 }

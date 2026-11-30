@@ -40,6 +40,14 @@ export const appRoutes: Route[] = [
                 path: 'clientes',
                 loadComponent: () => import('./home/clientes.component').then(m => m.ClientesComponent)
             },
+            {
+                path: 'servicios',
+                loadComponent: () => import('./home/servicios.component').then(m => m.ServiciosComponent)
+            },
+            {
+                path: 'contact',
+                loadComponent: () => import('./home/contacto.component').then(m => m.ContactoComponent)
+            },
             { path: 'login', component: LoginComponent },
             { path: 'menu', component: MenuComponent },
             { path: 'userabm', component: UserAbmComponent },
