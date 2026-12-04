@@ -160,9 +160,10 @@
                                 <hr>
 
                                 <!-- 🔹 DOMICILIO -->
+                                <!-- 🔹 DOMICILIO -->
                                 <h6 class="mb-3">Domicilio</h6>
 
-                                <div class="row">
+                                <div class="row" *ngIf="nuevaEntidad.domicilio">
                                     <div class="col-md-6">
 
                                         <div class="mb-2">
@@ -258,9 +259,8 @@
 
                                 <!--  BOTONES -->
                                 <div class="text-end">
-                                    <button type="submit" class="btn btn-primary px-4 py-2"
-                                            style="font-size: 14px; min-width: 120px;">
-                                        {{ esEdicion ? 'Actualizar' : 'Guardar' }}
+                                    <button type="submit" class="btn btn-primary btn-guardar-accion">
+                                        Guardar
                                     </button>
 
                                     <button type="button" class="btn btn-secondary ms-2" (click)="cerrarModal()">

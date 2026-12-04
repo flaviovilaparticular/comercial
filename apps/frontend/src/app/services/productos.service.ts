@@ -38,7 +38,8 @@ export interface Producto {
 })
 export class ProductosService {
 
-    private apiUrl = `${environment.apiUrl}/parametros/productos`;
+    ///private apiUrl = `${environment.apiUrl}/parametros/productos`;
+    private apiUrl = `${environment.apiUrl}/productos`;
 
     constructor(private http: HttpClient) { }
 

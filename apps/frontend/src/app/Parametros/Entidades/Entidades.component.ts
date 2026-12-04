@@ -7,8 +7,6 @@ import { HeaderSistemaComponent } from '../../header/header-sistema.component';
 import { EntidadesService, Entidad } from '../../services/entidades.service';
 import { CuentaCorrienteService, CuentaCorriente, DatosPago } from '../../services/cuentacorriente.service';
 
-
-
 @Component({
     selector: 'app-entidades',
     standalone: true,
@@ -26,7 +24,6 @@ export class EntidadesComponent implements OnInit {
     nuevaEntidad: Entidad = this.getEntidadVacia();
 
     filtroMovimientos: 'todos' | 'pendientes' | 'canceladas' = 'todos';
-
     movimientosFiltrados: any[] = [];
 
     mostrarModalCuentaCorriente = false;
@@ -34,9 +31,6 @@ export class EntidadesComponent implements OnInit {
     movimientosProveedor: any[] = [];
     movSeleccionadoPago: any = null;
 
-
-
-    //  Definición actualizada en Entidades.component.ts
     nuevoPago = {
         tipoComprobante: 'RECIBO',
         nroComprobante: '',
@@ -51,12 +45,9 @@ export class EntidadesComponent implements OnInit {
         private entidadesService: EntidadesService,
         private cuentaCorrienteService: CuentaCorrienteService
     ) { }
+
     ngOnInit() {
         this.route.queryParams.subscribe(params => {
-            console.log('--- PARÁMETROS RECIBIDOS ---', params);
-            console.log('VALOR DE tipo:', params['tipo']);
-            console.log('VALOR DE abrirNuevo:', params['abrirNuevo']);
-
             const tipo = params['tipo'];
 
             if (tipo === 'proveedor') {
@@ -66,8 +57,6 @@ export class EntidadesComponent implements OnInit {
             } else {
                 this.modo = 'TODOS';
             }
-
-            console.log('MODO ESTABLECIDO:', this.modo);
 
             this.cargarEntidades();
 
@@ -88,8 +77,6 @@ export class EntidadesComponent implements OnInit {
         this.cargarCuentaCorrienteProveedor(entidad._id);
     }
 
-
-
     cargarCuentaCorrienteProveedor(idEntidad: string) {
         this.cuentaCorrienteService.getCuentasCorrientes({
             idEntidad: idEntidad,
@@ -103,7 +90,6 @@ export class EntidadesComponent implements OnInit {
                     montoPago: mov.montoPago ?? mov.datosPago?.monto ?? 0
                 }));
 
-                // ✅ Aplicamos el filtro actual sobre los nuevos datos recibidos
                 this.filtrarMovimientos(this.filtroMovimientos);
             },
             error: (err) => console.error('Error cargando movimientos de la CC:', err)
@@ -126,30 +112,7 @@ export class EntidadesComponent implements OnInit {
         this.movimientosProveedor = [];
         this.saldoTotalProveedor = 0;
     }
-    /*
-        cargarMovimientosMock(idEntidad?: string) {
-            const movimientosDePrueba = [
-                {
-                    datosEntidad: { idEntidad: "698a5549450276a2547e3fc6" },
-                    tipoEntidad: "Proveedor",
-                    nroComprobante: "0001-00000001",
-                    montoTotal: 121000,
-                    montoPago: 21000
-                },
-                {
-                    datosEntidad: { idEntidad: "698a5549450276a2547e3fc6" },
-                    tipoEntidad: "Proveedor",
-                    nroComprobante: "0001-00000002",
-                    montoTotal: 379000,
-                    montoPago: 0
-                }
-            ];
-    
-            this.movimientosProveedor = movimientosDePrueba.filter(
-                m => m.tipoEntidad === 'Proveedor'
-            );
-        }
-    */
+
     cargarEntidades() {
         if (this.modo === 'PROVEEDORES') {
             this.entidadesService.getProveedores()
@@ -167,11 +130,42 @@ export class EntidadesComponent implements OnInit {
         return {
             tipoPersona: 'FISICA',
             nombreRazonSocial: '',
+            nombreFantasia: '',
             tipoDocumento: 'DNI',
             documentoNumero: '',
             condicionIVA: 'FINAL',
-            contacto: {}
-        };
+            domicilio: {
+                calle: '',
+                pisoDepto: '',
+                localidad: '',
+                provincia: '',
+                codigoPostal: ''
+            },
+            contacto: {
+                telefonoPrincipal: '',
+                telefonoSecundario: '',
+                email: '',
+                web: ''
+            },
+            activo: true,
+            observacionesGenerales: ''
+        } as Entidad;
+    }
+
+    private normalizarEntidad(entidad?: Partial<Entidad>): Entidad {
+        const base = this.getEntidadVacia();
+        return {
+            ...base,
+            ...entidad,
+            domicilio: {
+                ...base.domicilio,
+                ...(entidad?.domicilio || {})
+            },
+            contacto: {
+                ...base.contacto,
+                ...(entidad?.contacto || {})
+            }
+        } as Entidad;
     }
 
     abrirModal(entidad?: Entidad) {
@@ -179,7 +173,7 @@ export class EntidadesComponent implements OnInit {
 
         if (entidad) {
             this.esEdicion = true;
-            this.nuevaEntidad = { ...entidad };
+            this.nuevaEntidad = this.normalizarEntidad(entidad);
         } else {
             this.esEdicion = false;
             this.nuevaEntidad = this.getEntidadVacia();
@@ -188,13 +182,11 @@ export class EntidadesComponent implements OnInit {
 
     cerrarModal() {
         this.mostrarModal = false;
+        this.esEdicion = false;
+        this.nuevaEntidad = this.getEntidadVacia();
     }
 
-
-
-
     filtrarMovimientos(filtro: 'todos' | 'pendientes' | 'canceladas'): void {
-
         this.filtroMovimientos = filtro;
 
         if (filtro === 'todos') {
@@ -215,6 +207,7 @@ export class EntidadesComponent implements OnInit {
             );
         }
     }
+
     guardarEntidad(form: NgForm) {
         if (form.invalid) {
             form.control.markAllAsTouched();
@@ -222,6 +215,26 @@ export class EntidadesComponent implements OnInit {
         }
 
         if (this.esEdicion && this.nuevaEntidad._id) {
+            // Reemplazá este llamado por el método de edición de EntidadesService si tenés uno distinto
+            this.entidadesService
+                .crearEntidad(this.nuevaEntidad)
+                .subscribe({
+                    next: (respuesta) => {
+                        const entidadGuardada = respuesta.data || respuesta;
+
+                        this.cerrarModal();
+                        this.cargarEntidades();
+
+                        this.router.navigate(['/movimientos'], {
+                            queryParams: {
+                                entidadCreadaId: entidadGuardada._id,
+                                tipo: this.modo === 'PROVEEDORES' ? 'COMPRA' : 'VENTA'
+                            }
+                        });
+                    },
+                    error: (err) => console.error('Error al actualizar entidad:', err)
+                });
+        } else {
             this.entidadesService
                 .crearEntidad(this.nuevaEntidad)
                 .subscribe({
@@ -229,6 +242,7 @@ export class EntidadesComponent implements OnInit {
                         const entidadCreada = respuesta.data || respuesta;
 
                         this.cerrarModal();
+                        this.cargarEntidades();
 
                         this.router.navigate(['/movimientos'], {
                             queryParams: {
@@ -237,26 +251,7 @@ export class EntidadesComponent implements OnInit {
                             }
                         });
                     },
-                    error: (err) => console.error('Error al crear:', err)
-                });
-
-        } else {
-            this.entidadesService
-                .crearEntidad(this.nuevaEntidad)
-                .subscribe({
-                    next: (respuesta) => {
-
-                        const entidadCreada = respuesta.data || respuesta;
-
-                        this.cerrarModal();
-
-                        this.router.navigate(['/movimientos'], {
-                            queryParams: {
-                                entidadCreada: entidadCreada._id
-                            }
-                        });
-                    },
-                    error: (err) => console.error('Error al crear:', err)
+                    error: (err) => console.error('Error al crear entidad:', err)
                 });
         }
     }
@@ -267,7 +262,6 @@ export class EntidadesComponent implements OnInit {
             .subscribe(() => this.cargarEntidades());
     }
 
-    // Despliega u oculta el formulario inline al hacer clic en "Pagar"
     toggleFormularioPago(mov: any) {
         if (this.movSeleccionadoPago?._id === mov._id) {
             this.cancelarPago();
@@ -284,7 +278,6 @@ export class EntidadesComponent implements OnInit {
         }
     }
 
-    // Resetea la selección y oculta el formulario inline
     cancelarPago() {
         this.movSeleccionadoPago = null;
         this.nuevoPago = {
@@ -299,7 +292,6 @@ export class EntidadesComponent implements OnInit {
     guardarPago(mov: CuentaCorriente, form: NgForm) {
         if (form.invalid || !mov._id) return;
 
-        // Adaptamos el objeto al tipo DatosPago aceptado por tu servicio
         const payloadDatosPago: DatosPago = {
             tipoComprobante: this.nuevoPago.tipoComprobante,
             nroComprobante: this.nuevoPago.nroComprobante,
@@ -308,12 +300,10 @@ export class EntidadesComponent implements OnInit {
             fechaPago: this.nuevoPago.fechaPago
         };
 
-        // Consumimos la ruta PUT /:id/cancelar de tu router
         this.cuentaCorrienteService.cancelarCuentaCorriente(mov._id, payloadDatosPago).subscribe({
-            next: (res) => {
-                this.cancelarPago(); // Cierra la fila desplegable del formulario
+            next: () => {
+                this.cancelarPago();
 
-                // Recargamos grilla y saldo para obtener los datos actualizados desde la BD
                 if (this.proveedorSeleccionado?._id) {
                     this.cargarCuentaCorrienteProveedor(this.proveedorSeleccionado._id);
                 }
@@ -321,8 +311,6 @@ export class EntidadesComponent implements OnInit {
             error: (err) => console.error('Error al registrar el pago en backend:', err)
         });
     }
-
-
 
     volver() {
         history.back();

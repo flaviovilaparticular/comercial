@@ -1,81 +1,6 @@
 {
   "version": "6.0",
-  "nxVersion": "19.8.4",
-  "deps": {
-    "@angular/animations": "^20.2.4",
-    "@angular/common": "~20.2.0",
-    "@angular/compiler": "~20.2.0",
-    "@angular/core": "~20.2.0",
-    "@angular/forms": "~20.2.0",
-    "@angular/platform-browser": "~20.2.0",
-    "@angular/platform-browser-dynamic": "~20.2.0",
-    "@angular/router": "~20.2.0",
-    "@fortawesome/fontawesome-free": "^7.1.0",
-    "@types/jwt-decode": "^2.2.1",
-    "axios": "^1.6.0",
-    "bcryptjs": "^3.0.2",
-    "body-parser": "^2.2.0",
-    "bootstrap": "^5.3.8",
-    "bootstrap-icons": "^1.13.1",
-    "cors": "^2.8.5",
-    "express": "~4.18.1",
-    "jsonwebtoken": "^9.0.2",
-    "jwt-decode": "^4.0.0",
-    "mongoose": "^8.19.0",
-    "rxjs": "~7.8.0",
-    "sweetalert2": "^11.26.2",
-    "zone.js": "~0.15.0",
-    "@angular-devkit/build-angular": "~20.2.0",
-    "@angular-devkit/core": "~20.2.0",
-    "@angular-devkit/schematics": "~20.2.0",
-    "@angular/build": "~20.2.0",
-    "@angular/cli": "~20.2.0",
-    "@angular/compiler-cli": "~20.2.0",
-    "@angular/language-service": "~20.2.0",
-    "@eslint/js": "^9.8.0",
-    "@nrwl/angular": "^19.8.4",
-    "@nrwl/node": "^19.8.4",
-    "@nx/angular": "21.5.2",
-    "@nx/devkit": "21.5.2",
-    "@nx/esbuild": "19.8.4",
-    "@nx/eslint": "21.5.2",
-    "@nx/eslint-plugin": "21.5.2",
-    "@nx/jest": "21.5.2",
-    "@nx/js": "21.5.2",
-    "@nx/node": "19.8.4",
-    "@nx/playwright": "21.5.2",
-    "@nx/web": "21.5.2",
-    "@nx/workspace": "21.5.2",
-    "@playwright/test": "^1.36.0",
-    "@schematics/angular": "~20.2.0",
-    "@swc-node/register": "~1.9.1",
-    "@swc/core": "~1.5.7",
-    "@swc/helpers": "~0.5.11",
-    "@types/cors": "^2.8.19",
-    "@types/express": "~4.17.13",
-    "@types/jest": "^30.0.0",
-    "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "20.19.9",
-    "@typescript-eslint/utils": "^8.40.0",
-    "angular-eslint": "^20.2.0",
-    "concurrently": "^9.2.1",
-    "esbuild": "^0.19.2",
-    "eslint": "^9.8.0",
-    "eslint-config-prettier": "^10.0.0",
-    "eslint-plugin-playwright": "^1.6.2",
-    "jest": "^30.0.2",
-    "jest-environment-jsdom": "^30.0.2",
-    "jest-environment-node": "^29.7.0",
-    "jest-preset-angular": "~15.0.0",
-    "jest-util": "^30.0.2",
-    "nx": "21.5.2",
-    "prettier": "^2.6.2",
-    "ts-jest": "^29.4.0",
-    "ts-node": "10.9.1",
-    "tslib": "^2.3.0",
-    "typescript": "~5.9.2",
-    "typescript-eslint": "^8.40.0"
-  },
+  "nxVersion": "21.5.2",
   "pathMappings": {},
   "nxJsonPlugins": [
     {
@@ -92,104 +17,6 @@
     }
   ],
   "fileMap": {
-    "nonProjectFiles": [
-      {
-        "file": "tmp/backend/main-with-require-overrides.js",
-        "hash": "5632968825117400376"
-      },
-      {
-        "file": "localidades_array.json",
-        "hash": "250243830524254863"
-      },
-      {
-        "file": ".prettierrc",
-        "hash": "16267754514737964994"
-      },
-      {
-        "file": "localidades_neuquen.ndjson",
-        "hash": "9125088022977453854"
-      },
-      {
-        "file": "eslint.config.mjs",
-        "hash": "10770449096712831357"
-      },
-      {
-        "file": "jest.preset.js",
-        "hash": "9430166341120122740"
-      },
-      {
-        "file": "package-lock.json",
-        "hash": "2940252927058252050"
-      },
-      {
-        "file": "package.json",
-        "hash": "16956255362439862066"
-      },
-      {
-        "file": "localidades.json",
-        "hash": "1125954287209021948"
-      },
-      {
-        "file": ".prettierignore",
-        "hash": "5407418692668764289"
-      },
-      {
-        "file": "jest.config.ts",
-        "hash": "6870352021923392442"
-      },
-      {
-        "file": ".npmrc",
-        "hash": "1743485301228659824"
-      },
-      {
-        "file": "provincias.ndjson",
-        "hash": "2837368727506543024"
-      },
-      {
-        "file": "nx.json",
-        "hash": "14508511091007246065"
-      },
-      {
-        "file": "eslint.config.js",
-        "hash": "2478217381773231556"
-      },
-      {
-        "file": "descargar_localidades.sh",
-        "hash": "13998710950959389692"
-      },
-      {
-        "file": "tsconfig.base.json",
-        "hash": "16936441711144470533"
-      },
-      {
-        "file": ".vscode/extensions.json",
-        "hash": "17554676857246940898"
-      },
-      {
-        "file": "localidades.ndjson",
-        "hash": "4497696427750424707"
-      },
-      {
-        "file": ".gitignore",
-        "hash": "55419664441019965"
-      },
-      {
-        "file": ".vscode/settings.json",
-        "hash": "3514828169431742997"
-      },
-      {
-        "file": "localidades.sh",
-        "hash": "4286652278149563526"
-      },
-      {
-        "file": "README.md",
-        "hash": "736736864670633800"
-      },
-      {
-        "file": ".env",
-        "hash": "10677983660510315994"
-      }
-    ],
     "projectFileMap": {
       "frontend-e2e": [
         {
@@ -222,6 +49,642 @@
         {
           "file": "apps/frontend-e2e/tsconfig.json",
           "hash": "2249461092017240593"
+        }
+      ],
+      "frontend": [
+        {
+          "file": "apps/frontend/eslint.config.cjs",
+          "hash": "6863544995924746399",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/frontend/jest.config.ts",
+          "hash": "14458212970000463922"
+        },
+        {
+          "file": "apps/frontend/project.json",
+          "hash": "10212988086016541827"
+        },
+        {
+          "file": "apps/frontend/public/1fondo.jpg",
+          "hash": "2657183088120438635"
+        },
+        {
+          "file": "apps/frontend/public/assets/img/fondo.jpg",
+          "hash": "2657183088120438635"
+        },
+        {
+          "file": "apps/frontend/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/frontend/public/fondo.jpg",
+          "hash": "11268789831368261628"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Bancos/Bancos.component.css",
+          "hash": "15198976140059887085"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Bancos/Bancos.component.html",
+          "hash": "3090354810066597717"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Bancos/Bancos.component.ts",
+          "hash": "2544017439846711442",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/CentroCostos/CentroCostos.component.css",
+          "hash": "953136583978555364"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/CentroCostos/CentroCostos.component.html",
+          "hash": "1873311442174456654"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/CentroCostos/CentroCostos.component.ts",
+          "hash": "659560880752670559",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Entidades/Entidades.component.css",
+          "hash": "2149129767929412667"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Entidades/Entidades.component.html",
+          "hash": "13192074875474948151"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Entidades/Entidades.component.ts",
+          "hash": "9728010211361597192",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Indices/indices.component.css",
+          "hash": "5875105495870348194"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Indices/indices.component.html",
+          "hash": "14857565605086779670"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Indices/indices.component.ts",
+          "hash": "783420704737478416",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Marcas/marcas.component.css",
+          "hash": "15198976140059887085"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Marcas/marcas.component.html",
+          "hash": "17214556035399556118"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Marcas/marcas.component.ts",
+          "hash": "17339072783593453251",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Rubros/rubros.component.css",
+          "hash": "15198976140059887085"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Rubros/rubros.component.html",
+          "hash": "961333413032535459"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Rubros/rubros.component.ts",
+          "hash": "11917464750957712278",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Sucursales/Sucursales.component.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Sucursales/Sucursales.component.html",
+          "hash": "5209168857813835790"
+        },
+        {
+          "file": "apps/frontend/src/app/Parametros/Sucursales/Sucursales.component.ts",
+          "hash": "17451355951696684262",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/app.component.html",
+          "hash": "16498897523005705592"
+        },
+        {
+          "file": "apps/frontend/src/app/app.component.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/frontend/src/app/app.component.ts",
+          "hash": "1475998279853690989",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/app.config.ts",
+          "hash": "9179942204212291300",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/app.routes.ts",
+          "hash": "2197700351958604674",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/app.spec.ts",
+          "hash": "12452868872971256122",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/auth.guard.ts",
+          "hash": "7931491091700152540",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/auth.interceptor.ts",
+          "hash": "7306823480718762507",
+          "deps": [
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/auth.service.ts",
+          "hash": "8601277406075223606",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router",
+            "npm:rxjs",
+            "npm:jwt-decode"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/environments/environment.prod.ts",
+          "hash": "9094161383031072098"
+        },
+        {
+          "file": "apps/frontend/src/app/environments/environment.ts",
+          "hash": "2059769969110934519"
+        },
+        {
+          "file": "apps/frontend/src/app/gestion/Productos/productos.component.css",
+          "hash": "2683869713679974521"
+        },
+        {
+          "file": "apps/frontend/src/app/gestion/Productos/productos.component.html",
+          "hash": "7113612290907338419"
+        },
+        {
+          "file": "apps/frontend/src/app/gestion/Productos/productos.component.ts",
+          "hash": "10243509399880011388",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/header/header-sistema.component.css",
+          "hash": "13127178805322699814"
+        },
+        {
+          "file": "apps/frontend/src/app/header/header-sistema.component.html",
+          "hash": "16229682307657959585"
+        },
+        {
+          "file": "apps/frontend/src/app/header/header-sistema.component.ts",
+          "hash": "3569924713650563878",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/header/header.component.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/frontend/src/app/header/header.component.html",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/frontend/src/app/header/header.component.ts",
+          "hash": "12052765805124241375",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/acercade.component.css",
+          "hash": "5926989627895406192"
+        },
+        {
+          "file": "apps/frontend/src/app/home/acercade.component.html",
+          "hash": "16750112870546749460"
+        },
+        {
+          "file": "apps/frontend/src/app/home/acercade.component.ts",
+          "hash": "12577322533190124562",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/clientes.component.css",
+          "hash": "5926989627895406192"
+        },
+        {
+          "file": "apps/frontend/src/app/home/clientes.component.html",
+          "hash": "11260991558051950066"
+        },
+        {
+          "file": "apps/frontend/src/app/home/clientes.component.ts",
+          "hash": "12869743932575385465",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/contacto.component.css",
+          "hash": "9814000395160440784"
+        },
+        {
+          "file": "apps/frontend/src/app/home/contacto.component.html",
+          "hash": "8057102810359385239"
+        },
+        {
+          "file": "apps/frontend/src/app/home/contacto.component.ts",
+          "hash": "14127305932397957699",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/home.component.css",
+          "hash": "4956047619746518043"
+        },
+        {
+          "file": "apps/frontend/src/app/home/home.component.html",
+          "hash": "12305908748339164265"
+        },
+        {
+          "file": "apps/frontend/src/app/home/home.component.ts",
+          "hash": "8118467294348759101",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/home/servicios.component.css",
+          "hash": "5926989627895406192"
+        },
+        {
+          "file": "apps/frontend/src/app/home/servicios.component.html",
+          "hash": "3149538018870344136"
+        },
+        {
+          "file": "apps/frontend/src/app/home/servicios.component.ts",
+          "hash": "8630698578134702389",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/layout/layout.component.css",
+          "hash": "14118926445238425488"
+        },
+        {
+          "file": "apps/frontend/src/app/layout/layout.component.html",
+          "hash": "17696711238539890582"
+        },
+        {
+          "file": "apps/frontend/src/app/layout/layout.component.ts",
+          "hash": "6352329673413999942",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/menu/menu.component.css",
+          "hash": "6815101803814749120"
+        },
+        {
+          "file": "apps/frontend/src/app/menu/menu.component.html",
+          "hash": "15307550010127247866"
+        },
+        {
+          "file": "apps/frontend/src/app/menu/menu.component.ts",
+          "hash": "1592585921931974059",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/movimientos/listadoMovimientos.component.css",
+          "hash": "5494309590128263035"
+        },
+        {
+          "file": "apps/frontend/src/app/movimientos/listadoMovimientos.component.html",
+          "hash": "7171776529942578254"
+        },
+        {
+          "file": "apps/frontend/src/app/movimientos/listadoMovimientos.component.ts",
+          "hash": "1633217741159895887",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/movimientos/movimientos.component.css",
+          "hash": "5494309590128263035"
+        },
+        {
+          "file": "apps/frontend/src/app/movimientos/movimientos.component.html",
+          "hash": "5780232149695908146"
+        },
+        {
+          "file": "apps/frontend/src/app/movimientos/movimientos.component.ts",
+          "hash": "15637864037681961777",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/nx-welcome.ts",
+          "hash": "7357349489891353751",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/Bancos.service.ts",
+          "hash": "17220874177059885590",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/CentrosCostos.service.ts",
+          "hash": "10137475253424107917",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/cuentacorriente.service.ts",
+          "hash": "5281388590680906375",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/entidades.service.ts",
+          "hash": "13298726471686039212",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/indices.services.ts",
+          "hash": "13826982935034308257",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/marcas.service.ts",
+          "hash": "12564602410272029260",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/movimientos.service.ts",
+          "hash": "1945546059341850750",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/productos.service.ts",
+          "hash": "14733689079223766182",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/rubros.service.ts",
+          "hash": "7722897449908356967",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/services/user.services.ts",
+          "hash": "5946169589801391990",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/user-abm/user-abm.component.css",
+          "hash": "15198976140059887085"
+        },
+        {
+          "file": "apps/frontend/src/app/user-abm/user-abm.component.html",
+          "hash": "3634830940341957058"
+        },
+        {
+          "file": "apps/frontend/src/app/user-abm/user-abm.component.ts",
+          "hash": "1956506855263998345",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/users/login/login.component.css",
+          "hash": "18412910073852213045"
+        },
+        {
+          "file": "apps/frontend/src/app/users/login/login.component.html",
+          "hash": "1348782687039382366"
+        },
+        {
+          "file": "apps/frontend/src/app/users/login/login.component.ts",
+          "hash": "8529376701959321441",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@angular/common",
+            "npm:@angular/router",
+            "npm:sweetalert2"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/app/users/register/register.component.css",
+          "hash": "7627706482786325077"
+        },
+        {
+          "file": "apps/frontend/src/app/users/register/register.component.html",
+          "hash": "13162859366627482253"
+        },
+        {
+          "file": "apps/frontend/src/app/users/register/register.component.ts",
+          "hash": "7155829820550301456",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/index.html",
+          "hash": "10958459893752702268"
+        },
+        {
+          "file": "apps/frontend/src/main.ts",
+          "hash": "16212528751736330947",
+          "deps": [
+            "npm:@angular/platform-browser",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/frontend/src/styles.scss",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "apps/frontend/src/test-setup.ts",
+          "hash": "1917999429567095215",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "apps/frontend/tsconfig.app.json",
+          "hash": "12834270188132019223"
+        },
+        {
+          "file": "apps/frontend/tsconfig.json",
+          "hash": "6343381516642186316"
+        },
+        {
+          "file": "apps/frontend/tsconfig.spec.json",
+          "hash": "1029128818174064697"
         }
       ],
       "backend": [
@@ -565,643 +1028,106 @@
           "file": "apps/backend/tsconfig.spec.json",
           "hash": "17313551537729802733"
         }
-      ],
-      "frontend": [
-        {
-          "file": "apps/frontend/eslint.config.cjs",
-          "hash": "6863544995924746399",
-          "deps": [
-            "npm:@nx/eslint-plugin"
-          ]
-        },
-        {
-          "file": "apps/frontend/jest.config.ts",
-          "hash": "14458212970000463922"
-        },
-        {
-          "file": "apps/frontend/project.json",
-          "hash": "10212988086016541827"
-        },
-        {
-          "file": "apps/frontend/public/1fondo.jpg",
-          "hash": "2657183088120438635"
-        },
-        {
-          "file": "apps/frontend/public/assets/img/fondo.jpg",
-          "hash": "2657183088120438635"
-        },
-        {
-          "file": "apps/frontend/public/favicon.ico",
-          "hash": "9303420814833116677"
-        },
-        {
-          "file": "apps/frontend/public/fondo.jpg",
-          "hash": "11268789831368261628"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Bancos/Bancos.component.css",
-          "hash": "15198976140059887085"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Bancos/Bancos.component.html",
-          "hash": "3090354810066597717"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Bancos/Bancos.component.ts",
-          "hash": "2544017439846711442",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/CentroCostos/CentroCostos.component.css",
-          "hash": "953136583978555364"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/CentroCostos/CentroCostos.component.html",
-          "hash": "1873311442174456654"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/CentroCostos/CentroCostos.component.ts",
-          "hash": "659560880752670559",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Entidades/Entidades.component.css",
-          "hash": "12239201185418362843"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Entidades/Entidades.component.html",
-          "hash": "12051811820639570312"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Entidades/Entidades.component.ts",
-          "hash": "8094674372218559349",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Indices/indices.component.css",
-          "hash": "5875105495870348194"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Indices/indices.component.html",
-          "hash": "14857565605086779670"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Indices/indices.component.ts",
-          "hash": "783420704737478416",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Marcas/marcas.component.css",
-          "hash": "15198976140059887085"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Marcas/marcas.component.html",
-          "hash": "17214556035399556118"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Marcas/marcas.component.ts",
-          "hash": "17339072783593453251",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Rubros/rubros.component.css",
-          "hash": "15198976140059887085"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Rubros/rubros.component.html",
-          "hash": "961333413032535459"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Rubros/rubros.component.ts",
-          "hash": "11917464750957712278",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Sucursales/Sucursales.component.css",
-          "hash": "3244421341483603138"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Sucursales/Sucursales.component.html",
-          "hash": "5209168857813835790"
-        },
-        {
-          "file": "apps/frontend/src/app/Parametros/Sucursales/Sucursales.component.ts",
-          "hash": "17451355951696684262",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/router",
-            "npm:@angular/common"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/app.component.html",
-          "hash": "16498897523005705592"
-        },
-        {
-          "file": "apps/frontend/src/app/app.component.scss",
-          "hash": "3244421341483603138"
-        },
-        {
-          "file": "apps/frontend/src/app/app.component.ts",
-          "hash": "1475998279853690989",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/app.config.ts",
-          "hash": "9179942204212291300",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/router",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/platform-browser"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/app.routes.ts",
-          "hash": "2197700351958604674",
-          "deps": [
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/app.spec.ts",
-          "hash": "12452868872971256122",
-          "deps": [
-            "npm:@angular/core"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/auth.guard.ts",
-          "hash": "7931491091700152540",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/auth.interceptor.ts",
-          "hash": "7306823480718762507",
-          "deps": [
-            "npm:@angular/common"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/auth.service.ts",
-          "hash": "8601277406075223606",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router",
-            "npm:rxjs",
-            "npm:jwt-decode"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/environments/environment.prod.ts",
-          "hash": "9094161383031072098"
-        },
-        {
-          "file": "apps/frontend/src/app/environments/environment.ts",
-          "hash": "2059769969110934519"
-        },
-        {
-          "file": "apps/frontend/src/app/gestion/Productos/productos.component.css",
-          "hash": "2683869713679974521"
-        },
-        {
-          "file": "apps/frontend/src/app/gestion/Productos/productos.component.html",
-          "hash": "7113612290907338419"
-        },
-        {
-          "file": "apps/frontend/src/app/gestion/Productos/productos.component.ts",
-          "hash": "10243509399880011388",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/header/header-sistema.component.css",
-          "hash": "13127178805322699814"
-        },
-        {
-          "file": "apps/frontend/src/app/header/header-sistema.component.html",
-          "hash": "16229682307657959585"
-        },
-        {
-          "file": "apps/frontend/src/app/header/header-sistema.component.ts",
-          "hash": "3569924713650563878",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/header/header.component.css",
-          "hash": "3244421341483603138"
-        },
-        {
-          "file": "apps/frontend/src/app/header/header.component.html",
-          "hash": "3244421341483603138"
-        },
-        {
-          "file": "apps/frontend/src/app/header/header.component.ts",
-          "hash": "12052765805124241375",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/home/acercade.component.css",
-          "hash": "5926989627895406192"
-        },
-        {
-          "file": "apps/frontend/src/app/home/acercade.component.html",
-          "hash": "16750112870546749460"
-        },
-        {
-          "file": "apps/frontend/src/app/home/acercade.component.ts",
-          "hash": "12577322533190124562",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/home/clientes.component.css",
-          "hash": "5926989627895406192"
-        },
-        {
-          "file": "apps/frontend/src/app/home/clientes.component.html",
-          "hash": "11260991558051950066"
-        },
-        {
-          "file": "apps/frontend/src/app/home/clientes.component.ts",
-          "hash": "12869743932575385465",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/home/contacto.component.css",
-          "hash": "9814000395160440784"
-        },
-        {
-          "file": "apps/frontend/src/app/home/contacto.component.html",
-          "hash": "8057102810359385239"
-        },
-        {
-          "file": "apps/frontend/src/app/home/contacto.component.ts",
-          "hash": "14127305932397957699",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router",
-            "npm:@angular/forms"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/home/home.component.css",
-          "hash": "4956047619746518043"
-        },
-        {
-          "file": "apps/frontend/src/app/home/home.component.html",
-          "hash": "12305908748339164265"
-        },
-        {
-          "file": "apps/frontend/src/app/home/home.component.ts",
-          "hash": "8118467294348759101",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/home/servicios.component.css",
-          "hash": "5926989627895406192"
-        },
-        {
-          "file": "apps/frontend/src/app/home/servicios.component.html",
-          "hash": "3149538018870344136"
-        },
-        {
-          "file": "apps/frontend/src/app/home/servicios.component.ts",
-          "hash": "8630698578134702389",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/layout/layout.component.css",
-          "hash": "14118926445238425488"
-        },
-        {
-          "file": "apps/frontend/src/app/layout/layout.component.html",
-          "hash": "17696711238539890582"
-        },
-        {
-          "file": "apps/frontend/src/app/layout/layout.component.ts",
-          "hash": "6352329673413999942",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/router",
-            "npm:@angular/common"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/menu/menu.component.css",
-          "hash": "6815101803814749120"
-        },
-        {
-          "file": "apps/frontend/src/app/menu/menu.component.html",
-          "hash": "1426979259528216425"
-        },
-        {
-          "file": "apps/frontend/src/app/menu/menu.component.ts",
-          "hash": "1592585921931974059",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/movimientos/listadoMovimientos.component.css",
-          "hash": "5494309590128263035"
-        },
-        {
-          "file": "apps/frontend/src/app/movimientos/listadoMovimientos.component.html",
-          "hash": "7171776529942578254"
-        },
-        {
-          "file": "apps/frontend/src/app/movimientos/listadoMovimientos.component.ts",
-          "hash": "1633217741159895887",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/movimientos/movimientos.component.css",
-          "hash": "5494309590128263035"
-        },
-        {
-          "file": "apps/frontend/src/app/movimientos/movimientos.component.html",
-          "hash": "5780232149695908146"
-        },
-        {
-          "file": "apps/frontend/src/app/movimientos/movimientos.component.ts",
-          "hash": "15637864037681961777",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/nx-welcome.ts",
-          "hash": "7357349489891353751",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/Bancos.service.ts",
-          "hash": "17220874177059885590",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/CentrosCostos.service.ts",
-          "hash": "10137475253424107917",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/cuentacorriente.service.ts",
-          "hash": "5281388590680906375",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/entidades.service.ts",
-          "hash": "13298726471686039212",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/indices.services.ts",
-          "hash": "13826982935034308257",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/marcas.service.ts",
-          "hash": "12564602410272029260",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/movimientos.service.ts",
-          "hash": "12338810605197658759",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/productos.service.ts",
-          "hash": "12826723394889872632",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/rubros.service.ts",
-          "hash": "7722897449908356967",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/services/user.services.ts",
-          "hash": "5946169589801391990",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:rxjs"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/user-abm/user-abm.component.css",
-          "hash": "15198976140059887085"
-        },
-        {
-          "file": "apps/frontend/src/app/user-abm/user-abm.component.html",
-          "hash": "3634830940341957058"
-        },
-        {
-          "file": "apps/frontend/src/app/user-abm/user-abm.component.ts",
-          "hash": "1956506855263998345",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/common",
-            "npm:@angular/forms",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/users/login/login.component.css",
-          "hash": "18412910073852213045"
-        },
-        {
-          "file": "apps/frontend/src/app/users/login/login.component.html",
-          "hash": "1348782687039382366"
-        },
-        {
-          "file": "apps/frontend/src/app/users/login/login.component.ts",
-          "hash": "8529376701959321441",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/forms",
-            "npm:@angular/common",
-            "npm:@angular/router",
-            "npm:sweetalert2"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/app/users/register/register.component.css",
-          "hash": "7627706482786325077"
-        },
-        {
-          "file": "apps/frontend/src/app/users/register/register.component.html",
-          "hash": "13162859366627482253"
-        },
-        {
-          "file": "apps/frontend/src/app/users/register/register.component.ts",
-          "hash": "7155829820550301456",
-          "deps": [
-            "npm:@angular/core",
-            "npm:@angular/forms"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/index.html",
-          "hash": "10958459893752702268"
-        },
-        {
-          "file": "apps/frontend/src/main.ts",
-          "hash": "16212528751736330947",
-          "deps": [
-            "npm:@angular/platform-browser",
-            "npm:@angular/router",
-            "npm:@angular/common"
-          ]
-        },
-        {
-          "file": "apps/frontend/src/styles.scss",
-          "hash": "5195668842064076916"
-        },
-        {
-          "file": "apps/frontend/src/test-setup.ts",
-          "hash": "1917999429567095215",
-          "deps": [
-            "npm:jest-preset-angular"
-          ]
-        },
-        {
-          "file": "apps/frontend/tsconfig.app.json",
-          "hash": "12834270188132019223"
-        },
-        {
-          "file": "apps/frontend/tsconfig.json",
-          "hash": "6343381516642186316"
-        },
-        {
-          "file": "apps/frontend/tsconfig.spec.json",
-          "hash": "1029128818174064697"
-        }
       ]
-    }
-  }
+    },
+    "nonProjectFiles": [
+      {
+        "file": ".env",
+        "hash": "10677983660510315994"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "55419664441019965"
+      },
+      {
+        "file": ".npmrc",
+        "hash": "1743485301228659824"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "5407418692668764289"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "17554676857246940898"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "3514828169431742997"
+      },
+      {
+        "file": "README.md",
+        "hash": "736736864670633800"
+      },
+      {
+        "file": "descargar_localidades.sh",
+        "hash": "13998710950959389692"
+      },
+      {
+        "file": "eslint.config.js",
+        "hash": "2478217381773231556"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "10770449096712831357"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "localidades.json",
+        "hash": "1125954287209021948"
+      },
+      {
+        "file": "localidades.ndjson",
+        "hash": "4497696427750424707"
+      },
+      {
+        "file": "localidades.sh",
+        "hash": "4286652278149563526"
+      },
+      {
+        "file": "localidades_array.json",
+        "hash": "250243830524254863"
+      },
+      {
+        "file": "localidades_neuquen.ndjson",
+        "hash": "9125088022977453854"
+      },
+      {
+        "file": "nx.json",
+        "hash": "14508511091007246065"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "2940252927058252050"
+      },
+      {
+        "file": "package.json",
+        "hash": "16956255362439862066"
+      },
+      {
+        "file": "provincias.ndjson",
+        "hash": "2837368727506543024"
+      },
+      {
+        "file": "tmp/backend/main-with-require-overrides.js",
+        "hash": "5632968825117400376"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "16936441711144470533"
+      }
+    ]
+  },
+  "externalNodesHash": "1364589802687676542"
 }

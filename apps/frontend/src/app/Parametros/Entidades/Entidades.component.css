@@ -52,3 +52,29 @@
         opacity: 1;
     }
 }
+
+.btn-guardar-accion {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 120px !important;
+    min-height: 38px !important;
+    padding: 8px 20px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    color: #ffffff !important;
+    background-color: #0d6efd !important;
+    border: 1px solid #0d6efd !important;
+    border-radius: 6px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-indent: 0 !important;
+    overflow: visible !important;
+}
+
+.btn-guardar-accion:hover {
+    background-color: #0b5ed7 !important;
+    border-color: #0a58ca !important;
+    color: #ffffff !important;
+}

@@ -69,7 +69,7 @@ export interface RespuestaMovimientos {
 })
 export class MovimientosService {
 
-    private apiUrl = `${environment.apiUrl}/parametros/movimientos`;
+    private apiUrl = `${environment.apiUrl}/movimientos`;
     constructor(private http: HttpClient) { }
 
     /**
