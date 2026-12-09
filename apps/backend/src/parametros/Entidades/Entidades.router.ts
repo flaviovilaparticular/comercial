@@ -6,10 +6,7 @@ import { successResponse, errorResponse } from '../../Utilidades/apiResponse';
 
 const router = Router();
 
-/**
- * 1️⃣ GET /
- * Obtener TODAS las entidades
- */
+
 router.get('/', verifyToken, async (req: Request, res: Response) => {
     try {
         const entidades = await EntidadModel.find().sort({ nombreRazonSocial: 1 });
@@ -24,7 +21,7 @@ router.get('/', verifyToken, async (req: Request, res: Response) => {
 });
 
 /**
- * 2️⃣ GET /proveedores
+ * 2️ GET /proveedores
  * Trae solo las entidades que tienen al menos un movimiento con tipoEntidad: "Proveedor"
  * (VA ANTES DE /:id PARA QUE EXPRESS NO CONFUNDA "proveedores" CON UN ID)
  */
@@ -42,7 +39,7 @@ router.get('/proveedores', verifyToken, async (req: Request, res: Response) => {
                             $match: {
                                 $expr: {
                                     $and: [
-                                        // 👈 Aquí está la corrección clave: $datosEntidad.idEntidad
+
                                         { $eq: [{ $toString: '$datosEntidad.idEntidad' }, { $toString: '$$entidadId' }] },
                                         { $eq: ['$tipoEntidad', 'Proveedor'] }
                                     ]
@@ -82,7 +79,7 @@ router.get('/proveedores', verifyToken, async (req: Request, res: Response) => {
 });
 
 /**
- * 3️⃣ GET /:id
+ *  GET /:id
  * Obtener entidad por ID (SIEMPRE AL FINAL DE LOS GET)
  */
 router.get('/:id', verifyToken, async (req: Request, res: Response) => {
@@ -115,7 +112,7 @@ router.get('/:id', verifyToken, async (req: Request, res: Response) => {
     }
 });
 /**
- * 🔹 POST /entidades
+ * POST /entidades
  * Crear entidad
  */
 router.post('/', verifyToken, async (req: Request, res: Response) => {
@@ -138,7 +135,7 @@ router.post('/', verifyToken, async (req: Request, res: Response) => {
 });
 
 /**
- * 🔹 PUT /entidades/:id
+ * PUT /entidades/:id
  * Actualizar entidad
  */
 router.put('/:id', verifyToken, async (req: Request, res: Response) => {

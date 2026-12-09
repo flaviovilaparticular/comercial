@@ -18,39 +18,6 @@
   ],
   "fileMap": {
     "projectFileMap": {
-      "frontend-e2e": [
-        {
-          "file": "apps/frontend-e2e/eslint.config.cjs",
-          "hash": "5108899909509588183",
-          "deps": [
-            "npm:eslint-plugin-playwright"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/playwright.config.ts",
-          "hash": "4535250053304126287",
-          "deps": [
-            "npm:@playwright/test",
-            "npm:@nx/playwright",
-            "npm:@nx/devkit"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/project.json",
-          "hash": "16623643415870234688"
-        },
-        {
-          "file": "apps/frontend-e2e/src/example.spec.ts",
-          "hash": "16019101014373124625",
-          "deps": [
-            "npm:@playwright/test"
-          ]
-        },
-        {
-          "file": "apps/frontend-e2e/tsconfig.json",
-          "hash": "2249461092017240593"
-        }
-      ],
       "frontend": [
         {
           "file": "apps/frontend/eslint.config.cjs",
@@ -526,7 +493,7 @@
         },
         {
           "file": "apps/frontend/src/app/services/cuentacorriente.service.ts",
-          "hash": "5281388590680906375",
+          "hash": "2693395996464329007",
           "deps": [
             "npm:@angular/core",
             "npm:@angular/common",
@@ -836,7 +803,7 @@
         },
         {
           "file": "apps/backend/src/parametros/Entidades/Entidades.router.ts",
-          "hash": "15018857311452087297",
+          "hash": "373796945143621330",
           "deps": [
             "npm:express",
             "npm:mongoose"
@@ -1027,6 +994,39 @@
         {
           "file": "apps/backend/tsconfig.spec.json",
           "hash": "17313551537729802733"
+        }
+      ],
+      "frontend-e2e": [
+        {
+          "file": "apps/frontend-e2e/eslint.config.cjs",
+          "hash": "5108899909509588183",
+          "deps": [
+            "npm:eslint-plugin-playwright"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/playwright.config.ts",
+          "hash": "4535250053304126287",
+          "deps": [
+            "npm:@playwright/test",
+            "npm:@nx/playwright",
+            "npm:@nx/devkit"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/project.json",
+          "hash": "16623643415870234688"
+        },
+        {
+          "file": "apps/frontend-e2e/src/example.spec.ts",
+          "hash": "16019101014373124625",
+          "deps": [
+            "npm:@playwright/test"
+          ]
+        },
+        {
+          "file": "apps/frontend-e2e/tsconfig.json",
+          "hash": "2249461092017240593"
         }
       ]
     },

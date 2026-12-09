@@ -50,7 +50,7 @@ export interface RespuestaGenerica {
 })
 export class CuentaCorrienteService {
 
-    private apiUrl = `${environment.apiUrl}/parametros/cuentacorriente`;
+    private apiUrl = `${environment.apiUrl}/cuentacorriente`;
 
     constructor(private http: HttpClient) { }
 
